@@ -1,1 +1,4 @@
-www.kamraj.com
+Type: CNAME
+Host: www.kamraj.co.in
+Value: praveen9848340608-oss.github.io
+TTL: Default
